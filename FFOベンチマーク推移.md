@@ -1,6 +1,7 @@
 # FFOベンチマーク推移
 
-※20180710が2行あるのは、clangの更新があり、前後で処理時間が大きく変わったことに気づいたため。20180710の2行目はApple LLVM version 9.1.0 (clang-902.0.39.1)
+20180710が2行あるのは、clangの更新があり、前後で処理時間が大きく変わったことに気づいたため。
+20180710の2行目はApple LLVM version 9.1.0 (clang-902.0.39.1)
 
 ## FFO #40
 |tag|score|internal|leaf|total|time(sec)|knps|
